@@ -6,6 +6,8 @@ from sqlalchemy.orm import sessionmaker
 from app.main import app, get_db
 from app.models import Base
 
+#Tests if the database receives and stores the information
+
 TEST_DB_URL = "sqlite+pysqlite:///:memory:"
 engine = create_engine(TEST_DB_URL, connect_args={"check_same_thread": False})
 TestingSessionLocal = sessionmaker(bind=engine, expire_on_commit=False)
